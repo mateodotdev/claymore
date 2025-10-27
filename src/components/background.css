@@ -1,0 +1,9 @@
+.gradient-background {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  background: linear-gradient(to top right, #f8f9fa, #e0f7fa);
+}

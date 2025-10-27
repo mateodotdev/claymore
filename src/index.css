@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #9ca3af;
+  --color-secondary: #d3e5eb;
+}
+.footer {
+  text-align: center;
+  padding: 15px;
+}
