@@ -1,4 +1,3 @@
-// walletApi.ts
 import { ALCHEMY_API_KEY } from "./apiservice";
 import { getChain } from "./chains";
 

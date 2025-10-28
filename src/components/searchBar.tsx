@@ -34,7 +34,7 @@ export function SearchBar({
                      hover:bg-black transition-all disabled:opacity-80
                      disabled:cursor-not-allowed flex items-center gap-2"
         >
-          {isLoading ? "Loading..." : "View Gallery"}
+          {isLoading ? "Loading..." : "View"}
           {!isLoading && <ArrowRight size={16} />}
         </button>
       </div>
