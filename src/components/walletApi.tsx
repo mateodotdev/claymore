@@ -27,7 +27,7 @@ export async function getWalletData(
     imageUrl:
       nft.media?.[0]?.gateway ||
       nft.media?.[0]?.raw ||
-      "data:image/svg+xml,...", 
+      "data:image/svg+xml,...",
     contractAddress: nft.contract.address,
     tokenId: nft.id.tokenId,
   }));
